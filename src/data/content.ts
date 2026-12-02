@@ -10,15 +10,15 @@ export const BRAND_COLORS = {
 
 export const ASSETS = {
   logo: '/images/logo_nutrimarmitas_novo.png',
-  logoFallback: 'https://i.ibb.co/xq99v8qn/patitour-2026-10-29-T113021-750.png',
+  logoFallback: 'https://raw.githubusercontent.com/easybyzcreator/imagens/439678c98e87031e8b8533073ca4c8d304741741/logo%20nutrimarmitas%20-%20fundo%20transp.png',
   valquiria: '/images/valquiria_top.png',
-  valquiriaRemote: 'https://i.postimg.cc/59wHXZdn/EASY-BYZ-CREATOR-(32).png',
+  valquiriaRemote: 'https://raw.githubusercontent.com/easybyzcreator/imagens/ded9969826b0d4ea72a107884f71ea83ca03be1c/EASY%20BYZ%20CREATOR%20(32).png',
   valquiriaLocal: '/images/valquiria_top.png',
   pwaIcon: '/images/pwa_icon.png',
   ebcLogo: '/images/logo_ebc_green.png',
   // Local Gastronomic & Meal Prep Photography
   marmitaFitness: '/images/marmita_fit.png',
-  nutricareGlp1: '/images/linha_nutricare_glp1.jpg',
+  nutricareGlp1: '/images/linha_nutricare_glp1.png',
   marmitaTradicional: '/images/marmita_gourmet.png',
   kitDetox: '/images/kit_detox_5dias.jpg',
 };
@@ -95,9 +95,9 @@ export const TRANSLATIONS = {
       {
         id: 'linha-nutricare-glp1',
         title: 'Linha NutriCare GLP-1',
-        category: 'Canetas Emagrecedoras',
+        category: 'Refeições',
         description: 'Refeições pensadas para quem utiliza canetas emagrecedoras, com atenção ao aporte proteico, porções equilibradas e praticidade no dia a dia.',
-        badge: 'NutriCare GLP-1',
+        badge: 'Kit de marmitas NutriCare',
         image: ASSETS.nutricareGlp1,
         tagline: 'Aporte proteico e porções equilibradas',
         actionUrl: CONTACT_LINKS.menuUrl,
@@ -314,9 +314,9 @@ export const TRANSLATIONS = {
       {
         id: 'linha-nutricare-glp1',
         title: 'NutriCare GLP-1 Line',
-        category: 'GLP-1 Support',
+        category: 'Meals',
         description: 'Thoughtfully designed meals for those on GLP-1 therapies, focusing on optimal protein intake, balanced portions, and daily ease.',
-        badge: 'NutriCare GLP-1',
+        badge: 'NutriCare Meal Kit',
         image: ASSETS.nutricareGlp1,
         tagline: 'High protein • Balanced portions',
         actionUrl: CONTACT_LINKS.menuUrl,

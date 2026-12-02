@@ -31,7 +31,7 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
     >
       <div
         id="product-detail-modal-content"
-        className="relative w-full max-w-sm overflow-hidden bg-white border border-[#d2dfce] rounded-3xl shadow-2xl text-[#435649]"
+        className="relative w-full max-w-sm max-h-[90vh] overflow-y-auto no-scrollbar bg-white border border-[#d2dfce] rounded-3xl shadow-2xl text-[#435649]"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Close Button */}
@@ -46,7 +46,7 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
         </button>
 
         {/* Cover Image */}
-        <div className="relative w-full h-48 bg-[#f4f7f2] overflow-hidden">
+        <div className="relative w-full aspect-square bg-[#f4f7f2] overflow-hidden">
           <img
             src={product.image}
             onError={(e) => {

@@ -44,7 +44,7 @@ export const ProductSection: React.FC<ProductSectionProps> = ({
             >
               {/* Product Image Cover */}
               <div
-                className="relative w-full aspect-[4/3] overflow-hidden bg-[#f4f7f2] cursor-pointer"
+                className="relative w-full aspect-square overflow-hidden bg-[#f4f7f2] cursor-pointer"
                 onClick={() => onSelectProduct(product)}
               >
                 <img
